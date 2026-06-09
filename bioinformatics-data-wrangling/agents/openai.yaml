@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bioinformatics Data Wrangling"
+  short_description: "Clean and align expression, metadata, and gene ID tables."
+  default_prompt: "Use $bioinformatics-data-wrangling to clean and align my expression matrix, clinical metadata, and group table for downstream analysis."
+
+policy:
+  allow_implicit_invocation: true
